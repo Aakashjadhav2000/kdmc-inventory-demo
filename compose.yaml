@@ -1,0 +1,49 @@
+# Local development only; not a production deployment manifest.
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?run scripts/init_env.py}
+      POSTGRES_USER: ${POSTGRES_USER:?run scripts/init_env.py}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run scripts/init_env.py}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+  backend:
+    build: ./backend
+    environment: &kdmc-backend-env
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?run scripts/init_env.py}
+      DJANGO_ENV: development
+      KDMC_DEMO: ${KDMC_DEMO:-0}
+      POSTGRES_DB: ${POSTGRES_DB:?}
+      POSTGRES_USER: ${POSTGRES_USER:?}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      POSTGRES_HOST: db
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+  expiry:
+    build: ./backend
+    environment: *kdmc-backend-env
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["python", "manage.py", "scan_expiry", "--watch"]
+    restart: on-failure
+  redis:
+    image: redis:7-alpine
+    # Reserved for future workers; not exposed to host.
+  frontend:
+    environment:
+      KDMC_API_TARGET: http://backend:8000
+    build: ./frontend
+    ports:
+      - "127.0.0.1:5173:5173"
+volumes:
+  pgdata:

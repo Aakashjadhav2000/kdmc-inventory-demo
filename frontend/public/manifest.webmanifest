@@ -1,0 +1,14 @@
+{
+  "name": "KDMC Healthcare",
+  "short_name": "KDMC",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#103c37",
+  "background_color": "#f3f7f6",
+  "icons": [
+    {"src": "/kdmc-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/kdmc-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

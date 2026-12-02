@@ -1,0 +1,190 @@
+[
+  {
+    "id": "DEMO-CDS",
+    "label": "CDS Store Pharmacist"
+  },
+  {
+    "id": "DEMO-KALYAN-DS",
+    "label": "Regional Store Pharmacist"
+  },
+  {
+    "id": "DEMO-DOMBIVALI-DS",
+    "label": "Regional Store Pharmacist"
+  },
+  {
+    "id": "DEMO-KUPHC",
+    "label": "Kalyan Demo UPHC"
+  },
+  {
+    "id": "DEMO-KRPHC",
+    "label": "Kalyan Demo RPHC"
+  },
+  {
+    "id": "DEMO-DUPHC",
+    "label": "Dombivali Demo UPHC"
+  },
+  {
+    "id": "DEMO-DRPHC",
+    "label": "Dombivali Demo RPHC"
+  },
+  {
+    "id": "DEMO-KHWC",
+    "label": "Kalyan Demo HWC"
+  },
+  {
+    "id": "DEMO-DHWC",
+    "label": "Dombivali Demo HWC"
+  },
+  {
+    "id": "DEMO-CHIEF",
+    "label": "Chief Pharmacy Officer"
+  },
+  {
+    "id": "DEMO-MO",
+    "label": "Medical Officer"
+  },
+  {
+    "id": "DEMO-MOH",
+    "label": "Medical Officer of Health"
+  },
+  {
+    "id": "DEMO-DEPUTY",
+    "label": "Deputy Commissioner"
+  },
+  {
+    "id": "DEMO-JOINT",
+    "label": "Joint Commissioner"
+  },
+  {
+    "id": "DEMO-COMMISSIONER",
+    "label": "Commissioner"
+  },
+  {
+    "id": "DEMO-ADMIN",
+    "label": "System Administrator"
+  },
+  {
+    "id": "DEMO-AUDITOR",
+    "label": "Auditor"
+  },
+  {
+    "id": "DEMO-VENDOR-1",
+    "label": "Demo Vendor"
+  },
+  {
+    "id": "DEMO-VENDOR-2",
+    "label": "Demo Vendor"
+  },
+  {
+    "id": "DEMO-VENDOR-3",
+    "label": "Demo Vendor"
+  },
+  {
+    "id": "DEMO-KUPHC02",
+    "label": "Kalyan Demo UPHC 2"
+  },
+  {
+    "id": "DEMO-KUPHC03",
+    "label": "Kalyan Demo UPHC 3"
+  },
+  {
+    "id": "DEMO-KUPHC04",
+    "label": "Kalyan Demo UPHC 4"
+  },
+  {
+    "id": "DEMO-KRPHC02",
+    "label": "Kalyan Demo RPHC 2"
+  },
+  {
+    "id": "DEMO-KRPHC03",
+    "label": "Kalyan Demo RPHC 3"
+  },
+  {
+    "id": "DEMO-DUPHC02",
+    "label": "Dombivali Demo UPHC 2"
+  },
+  {
+    "id": "DEMO-DUPHC03",
+    "label": "Dombivali Demo UPHC 3"
+  },
+  {
+    "id": "DEMO-DUPHC04",
+    "label": "Dombivali Demo UPHC 4"
+  },
+  {
+    "id": "DEMO-DUPHC05",
+    "label": "Dombivali Demo UPHC 5"
+  },
+  {
+    "id": "DEMO-DRPHC02",
+    "label": "Dombivali Demo RPHC 2"
+  },
+  {
+    "id": "DEMO-DRPHC03",
+    "label": "Dombivali Demo RPHC 3"
+  },
+  {
+    "id": "DEMO-DRPHC04",
+    "label": "Dombivali Demo RPHC 4"
+  },
+  {
+    "id": "DEMO-DRPHC05",
+    "label": "Dombivali Demo RPHC 5"
+  },
+  {
+    "id": "DEMO-DRPHC06",
+    "label": "Dombivali Demo RPHC 6"
+  },
+  {
+    "id": "DEMO-DRPHC07",
+    "label": "Dombivali Demo RPHC 7"
+  },
+  {
+    "id": "DEMO-KUPHC-HWC2",
+    "label": "Kalyan Demo HWC KUP-2"
+  },
+  {
+    "id": "DEMO-KRPHC02-HWC1",
+    "label": "Kalyan Demo HWC KRP02-1"
+  },
+  {
+    "id": "DEMO-KUPHC03-HWC1",
+    "label": "Kalyan Demo HWC KUP03-1"
+  },
+  {
+    "id": "DEMO-KUPHC03-HWC2",
+    "label": "Kalyan Demo HWC KUP03-2"
+  },
+  {
+    "id": "DEMO-KUPHC03-HWC3",
+    "label": "Kalyan Demo HWC KUP03-3"
+  },
+  {
+    "id": "DEMO-DUPHC-HWC2",
+    "label": "Dombivali Demo HWC DUP-2"
+  },
+  {
+    "id": "DEMO-DRPHC02-HWC1",
+    "label": "Dombivali Demo HWC DRP02-1"
+  },
+  {
+    "id": "DEMO-DRPHC02-HWC2",
+    "label": "Dombivali Demo HWC DRP02-2"
+  },
+  {
+    "id": "DEMO-DUPHC04-HWC1",
+    "label": "Dombivali Demo HWC DUP04-1"
+  },
+  {
+    "id": "DEMO-DUPHC04-HWC2",
+    "label": "Dombivali Demo HWC DUP04-2"
+  },
+  {
+    "id": "DEMO-DUPHC04-HWC3",
+    "label": "Dombivali Demo HWC DUP04-3"
+  },
+  {
+    "id": "DEMO-DRPHC06-HWC1",
+    "label": "Dombivali Demo HWC DRP06-1"
+  }
+]

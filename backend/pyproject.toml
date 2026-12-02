@@ -1,0 +1,5 @@
+[tool.vercel]
+entrypoint = "config/wsgi.py"
+
+[tool.vercel.scripts]
+build = "python manage.py migrate --noinput && python manage.py seed_demo && python manage.py scan_expiry"
